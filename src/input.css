@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Krona+One&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Roboto+Flex:opsz,wght,XOPQ,XTRA,YOPQ,YTDE,YTFI,YTLC,YTUC@8..144,100..1000,96,468,79,-203,738,514,712&family=Roboto:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import 'tailwindcss';
+
+@layer base {
+    *{
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+        scroll-behavior: smooth;
+    }
+
+    @keyframes scroll {
+     from{
+      transform: translateX(100%);
+    }
+
+    to{
+      transform: translateX(-100%);
+    }
+  }
+}
+
+@theme {
+    --color-primary: #0a1a3f;
+    --color-secondary: #0047ab;
+    --color-accent: #7dafff;
+    --color-scroll-down: #D9D9D933;
+    --color-sky-blue: #508AE1;
+
+    --font-roboto-flex: 'Roboto Flex', sans-serif;
+
+    --font-sf-extralight: 'SF Pro Display Extralight', 'Roboto Flex';
+    --font-sf-light: 'SF Pro Display Light', 'Roboto Flex';
+    --font-sf-regular: 'SF Pro Display', 'Roboto Flex';
+    --font-sf-medium: 'SF Pro Display Medium', 'Roboto Flex';
+    --font-sf-semibold: 'SF Pro Display Semibold', 'Roboto Flex';
+    --font-sf-bold: 'SF Pro Display Bold', 'Roboto Flex';
+    --font-sf-black: 'SF Pro Display Black', 'Roboto Flex';
+}
+
+/* SF Pro */
+@font-face {
+  font-family: 'SF Pro Display Extralight';
+  src: url('assets/fonts/SF-Pro-Display-Ultralight.otf') format('truetype');
+}
+
+@font-face {
+  font-family: 'SF Pro Display Light';
+  src: url('assets/fonts/SF-Pro-Display-Light.otf') format('truetype');
+}
+
+@font-face {
+  font-family: 'SF Pro Display';
+  src: url('assets/fonts/SF-Pro-Display-Regular.otf') format('truetype');
+}
+
+@font-face {
+  font-family: 'SF Pro Display Medium';
+  src: url('assets/fonts/SF-Pro-Display-Medium.otf') format('truetype');
+}
+
+@font-face {
+  font-family: 'SF Pro Display Semibold';
+  src: url('assets/fonts/SF-Pro-Display-Semibold.otf') format('truetype');
+}
+
+@font-face {
+  font-family: 'SF Pro Display Bold';
+  src: url('assets/fonts/SF-Pro-Display-Bold.otf') format('truetype');
+}
+
+@font-face {
+  font-family: 'SF Pro Display Black';
+  src: url('assets/fonts/SF-Pro-Display-Black.otf') format('truetype');
+}
+/* SF Pro End */
+
+@utility scroll-animation{
+  animation: scroll 20s linear infinite;
+}
+
+@utility color-background {
+    background: linear-gradient(180deg, #0a1a3f, #0047ab, #7dafff );
+}
+
+@utility white-gradient {
+    background: linear-gradient(180deg, #ffffff00, #ffffff80, #ffffff);
+}
+
+@utility scrollbar-none{
+  &::-webkit-scrollbar {
+    display: none;
+  }
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* html{
+    color: #ffffff81;
+} */

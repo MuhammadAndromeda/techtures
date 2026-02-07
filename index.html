@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Techture | Timeline of Technology</title>
+    <link rel="stylesheet" href="./src/output.css">
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v6.5.1/css/all.css">
+    <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v6.5.1/css/sharp-thin.css">
+    <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v6.5.1/css/sharp-solid.css">
+    <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v6.5.1/css/sharp-regular.css">
+    <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v6.5.1/css/sharp-light.css">
+</head>
+<body class="w-full h-auto color-background bg-no-repeat bg-contain overflow-x-hidden">
+    <header class="w-full h-auto fixed top-0 z-30 flex justify-end items-center">
+        <nav class="w-full h-auto backdrop-blur-sm py-8 px-12 flex justify-center items-center">
+
+            <div class="w-max gap-10 flex justify-center items-center">
+                <a href="#home" class="text-white hover:text-accent text-center text-base font-sf-light capitalize tracking-wider border-b-2 border-b-transparent hover:border-b-accent transition-all duration-300 invisible md:visible">home</a>
+                <a href="#problem" class="text-white hover:text-accent text-center text-base font-sf-light capitalize tracking-wider border-b-2 border-b-transparent hover:border-b-accent transition-all duration-300 invisible md:visible">problem</a>
+                <a href="#shift" class="text-white hover:text-accent text-center text-base font-sf-light capitalize tracking-wider border-b-2 border-b-transparent hover:border-b-accent transition-all duration-300 invisible md:visible">shift</a>
+                <a href="#now" class="text-white hover:text-accent text-center text-base font-sf-light capitalize tracking-wider border-b-2 border-b-transparent hover:border-b-accent transition-all duration-300 invisible md:visible">now</a>
+                <a href="#future" class="text-white hover:text-accent text-center text-base font-sf-light capitalize tracking-wider border-b-2 border-b-transparent hover:border-b-accent transition-all duration-300 invisible md:visible">future</a>
+            </div>
+
+            <button onclick="bars()" class="py-2 px-3 bg-white rounded-sm fa-solid fa-bars text-primary text-2xl cursor-pointer absolute right-10 visible md:invisible"></button>
+        </nav>
+
+        <aside id="short" class="w-80 h-screen py-10 px-8 bg-secondary/80 backdrop-blur-xs absolute top-0 gap-8 flex flex-col justify-start items-start z-20 transition-all duration-300 translate-x-full">
+            <div class="w-full flex justify-between items-center">
+                <a href="#" class="text-white text-4xl text-left font-sf-bold capitalize tracking-wide">Techture</a>
+                <button onclick="cancel()" class="fa-solid fa-bars-sort text-white text-3xl cursor-pointer"></button>
+            </div>
+
+            <div class="w-max gap-3 flex flex-col justify-center items-start">
+                <a href="#home" class="text-white hover:text-accent text-center text-lg font-sf-light capitalize tracking-wider border-b-2 border-b-transparent hover:border-b-accent transition-all duration-300">home</a>
+                <a href="#problem" class="text-white hover:text-accent text-center text-lg font-sf-light capitalize tracking-wider border-b-2 border-b-transparent hover:border-b-accent transition-all duration-300">problem</a>
+                <a href="#shift" class="text-white hover:text-accent text-center text-lg font-sf-light capitalize tracking-wider border-b-2 border-b-transparent hover:border-b-accent transition-all duration-300">shift</a>
+                <a href="#now" class="text-white hover:text-accent text-center text-lg font-sf-light capitalize tracking-wider border-b-2 border-b-transparent hover:border-b-accent transition-all duration-300">now</a>
+                <a href="#future" class="text-white hover:text-accent text-center text-lg font-sf-light capitalize tracking-wider border-b-2 border-b-transparent hover:border-b-accent transition-all duration-300">future</a>
+            </div>
+        </aside>
+    </header>
+
+    <main class="w-full h-max flex flex-col justify-center items-center">
+        <aside class="w-auto h-auto fixed z-20 bottom-10 flex justify-center items-center">
+            <button class="py-3 px-12 rounded-full bg-scroll-down/20 backdrop-blur-sm border-2 border-white text-white text-lg text-center font-sf-regular uppercase italic tracking-wide cursor-pointer">scroll down<i class="fa-solid fa-arrow-down ml-4"></i></button>
+        </aside>
+
+        <section id="home" class="w-full h-screen flex justify-center items-center">
+            <div class="w-full gap-3 px-8 md:px-80 flex flex-col justify-center items-center">
+                <div class="w-full flex flex-col justify-center items-center">
+                    <h1 class="text-white text-center text-5xl md:text-7xl font-sf-semibold tracking-wide leading-snug capitalize">technology evolves.</h1>
+                    <h2 class="text-white text-center text-5xl md:text-7xl font-sf-semibold tracking-wide leading-snug capitalize">humanity <span class="font-roboto-flex italic">transforms.</span></h2>
+                </div>
+                <p class="text-white text-center text-base md:text-xl font-sf-light tracking-wider">Explore the timeline and experience the benefits of technology that has changed the world and promoted human survival.</p>
+            </div>
+        </section>
+
+        <section id="problem" class="w-full h-auto py-40 px-20 gap-8 flex flex-col justify-center items-center">
+            <header class="w-full gap-2 flex flex-col justify-center items-center">
+                <h1 class="text-white text-center text-7xl font-sf-semibold capitalize tracking-wide">human problems.</h1>
+                <p class="text-white text-center text-2xl font-sf-light tracking-wide italic">(before technology)</p>
+            </header>
+
+            <div class="w-full gap-4 flex flex-col justify-center items-center">
+                <div class="w-full gap-4 flex justify-center items-center">
+                    <div style="background-image: url('./src/assets/images/gambar1.png');" class="w-[70%] h-90 bg-no-repeat bg-cover bg-center rounded-2xl overflow-hidden flex justify-center items-end">
+                        <div class="w-full white-gradient p-6 gap-3 flex justify-start items-end">
+                            <p class="text-black text-5xl text-left italic font-sf-semibold capitalize">slow communication.</p>
+                            <span class="text-black text-sm text-left italic font-sf-regular capitalize">In the past, just to send a message, <br>people had to pay $300 per message.</span>
+                        </div>
+                    </div>
+                    <div style="background-image: url('./src/assets/images/gambar2.png');" class="w-[30%] h-90 bg-no-repeat bg-cover bg-center rounded-2xl overflow-hidden flex justify-center items-end">
+                        <div class="w-full white-gradient p-6 gap-3 flex justify-start items-end">
+                            <p class="text-black text-4xl text-center italic font-sf-semibold capitalize">limitted knowledge acces.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full gap-4 flex justify-center items-center">
+                    <div style="background-image: url('./src/assets/images/gambar4.png');" class="w-[30%] h-90 bg-no-repeat bg-cover bg-center rounded-2xl overflow-hidden flex justify-center items-end">
+                        <div class="w-full white-gradient p-6 gap-3 flex justify-start items-end">
+                            <p class="text-black text-4xl text-center italic font-sf-semibold capitalize">Slow transportation.</p>
+                        </div>
+                    </div>
+                    <div style="background-image: url('./src/assets/images/gambar3.png');" class="w-[70%] h-90 bg-no-repeat bg-cover bg-center rounded-2xl overflow-hidden flex justify-center items-end">
+                        <div class="w-full white-gradient p-6 gap-3 flex justify-start items-end">
+                            <p class="text-black text-5xl text-left italic font-sf-semibold capitalize">Isolation.</p>
+                            <span class="text-black text-sm text-left italic font-sf-regular capitalize">People in the past were very out of touch with world developments.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="shift" class="w-full h-380 px-20 gap-16 flex flex-col justify-start items-center">
+            <header class="w-full pr-160 gap-4 flex flex-col justify-center items-start">
+                <h1 class="text-white text-left text-7xl font-sf-semibold capitalize tracking-wide">the shift of technology.</h1>
+                <p class="text-white text-left text-2xl font-sf-regular tracking-wide italic">Technology didn't just evolve, <span class="not-italic font-sf-light">it reshaped how humans live, connect, and dream.</span></p>
+            </header>
+
+            <div class="w-full flex justify-center items-start">
+                <div class="w-full h-max absolute flex justify-center items-center">
+                    <img src="./src/assets/images/image.png" alt="image" class="w-full h-auto">
+                    <img src="./src/assets/icons/Star.svg" alt="star" class="w-25 h-auto right-20 top-70 absolute">
+                    <img src="./src/assets/icons/Star.svg" alt="star" class="w-25 h-auto left-30 bottom-80 absolute">
+                    <div class="w-full px-80 absolute flex justify-center items-center">
+                        <article class="text-white text-center text-2xl font-sf-regular tracking-wide z-10">Once, distance meant isolation. Letters traveled slowly, and knowledge was limited to a few. Then computers arrived, accelerating human thinking and opening new possibilities. Smartphones placed the world into our hands, turning moments into connections and ideas into instant action.</article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section
+            class="text-white relative flex flex-col px-4 py-16 overflow-hidden md:flex-row md:overflow-visible md:px-12">
+            <div
+                class="flex flex-col gap-4 z-10 text-center md:text-left md:gap-8">
+                <h2
+                    class="text-4xl font-semibold md:text-7xl md:w-1/4 lg:w-1/2 lg:text-9xl">The
+                    Future Vision</h2>
+                <p class="md:w-2/3 md:text-xl lg:w-1/2">From the early days of
+                    innovation to the rise of intelligent
+                    technology, humanity has continuously evolved alongside its
+                    creations. This journey explores how computers, smartphones,
+                    electric mobility, and artificial intelligence reshape not
+                    only the way we live, but the way we connect, think, and
+                    build a more human-centered future.</p>
+                <div class="flex flex-wrap justify-center gap-2 md:justify-start md:w-3/4 lg:w-1/2">
+                    <a href="#"
+                        class="flex gap-1 justify-center items-center px-4 py-2 text-sm rounded-full border border-white lg:text-lg hover:bg-[#0A1A3F] hover:border-[#0A1A3F] transition">Human-centered
+                        design</a>
+                    <a href="#"
+                        class="flex gap-1 justify-center items-center px-4 py-2 text-sm rounded-full border border-white lg:text-lg hover:bg-[#0A1A3F] hover:border-[#0A1A3F] transition">Ethical
+                        intelligence</a>
+                    <a href="#"
+                        class="flex gap-1 justify-center items-center px-4 py-2 text-sm rounded-full border border-white lg:text-lg hover:bg-[#0A1A3F] hover:border-[#0A1A3F] transition">Sustainable
+                        innovation</a>
+                    <a href="#"
+                        class="flex gap-1 justify-center items-center px-4 py-2 text-sm rounded-full border border-white lg:text-lg hover:bg-[#0A1A3F] hover:border-[#0A1A3F] transition">Connected
+                        humanity</a>
+                </div>
+            </div>
+            <img src="./src/assets/images/the-future-vision-img.png"
+                alt="A new robot of honda waving to the screen"
+                class="w-50 h-auto absolute right-0 bottom-0 opacity-50 md:opacity-100 md:w-100 md:-top-40 lg:-top-75 lg:w-130">
+        </section>
+
+        <section id="skill" class="w-full h-auto py-5 bg-white relative flex justify-center items-center scrollbar-none">
+            <div class="w-full overflow-x-hidden flex flex-row gap-30 justify-center items-center scrollbar-none" id="scroller">
+                <div class="scroll-animation gap-14 shrink-0 flex justify-center items-center hover:[animation-play-state:paused] scrollbar-none">
+                    <span class="text-sky-blue text-center text-5xl font-sf-bold uppercase">technology</span>
+                    <img src="./src/assets/icons/bintang-biru.png" alt="bintang biru" class="w-10 h-auto">
+                    <span class="text-sky-blue text-center text-5xl font-sf-bold uppercase">future</span>
+                    <img src="./src/assets/icons/bintang-biru.png" alt="bintang biru" class="w-10 h-auto">
+                    <span class="text-sky-blue text-center text-5xl font-sf-bold uppercase">artificial</span>
+                    <img src="./src/assets/icons/bintang-biru.png" alt="bintang biru" class="w-10 h-auto">
+                    <span class="text-sky-blue text-center text-5xl font-sf-bold uppercase">intelligence</span>
+                    <img src="./src/assets/icons/bintang-biru.png" alt="bintang biru" class="w-10 h-auto">
+                    <span class="text-sky-blue text-center text-5xl font-sf-bold uppercase">visioner</span>
+                    <img src="./src/assets/icons/bintang-biru.png" alt="bintang biru" class="w-10 h-auto">
+                </div>
+            </div>
+        </section>
+        <section class="py-30 space-y-8 px-8 lg:px-20">
+            <!-- Upper -->
+            <div class="flex flex-col lg:flex-row gap-12 items-center justify-between">
+                <div class="text-4xl lg:text-7xl text-center lg:text-left text-white font-sf-bold">
+                    <h1>Want to be the <br> part of us?</h1>
+                </div>
+                <div class="pt-0 lg:pt-10">
+                    <h1 class="mb-4 text-lg text-white lg:text-xl">Make sure to follow our social media below</h1>
+                    <ul class="grid grid-cols-2 gap-x-4 gap-y-2">
+                        <li class="flex border border-white rounded-full px-6 py-2 lg:py-2 lg:px-6 w-fit h-fit items-center justify-center text-white bg-transparent hover:bg-white hover:text-[#6DA2F4] transition">
+                            <a href="https://instagram.com/qarh_project" class="text-sm lg:text-xl"><i class="fa-brands fa-instagram"></i> @qarh_project</a>
+                        </li>
+                        <li class="flex border border-white rounded-full px-6 py-2 lg:py-2 lg:px-6 w-fit h-fit items-center justify-center text-white bg-transparent hover:bg-white hover:text-[#6DA2F4] transition">
+                            <a href="https://instagram.com/consomeatsky" class="text-sm lg:text-xl"><i class="fa-brands fa-instagram"></i> @consomeatsky</a>
+                        </li>
+                        <li class="flex border border-white rounded-full px-6 py-2 lg:py-2 lg:px-6 w-fit h-fit items-center justify-center text-white bg-transparent hover:bg-white hover:text-[#6DA2F4] transition">
+                            <a href="https://instagram.com/muhashar_hrp" class="text-sm lg:text-xl"><i class="fa-brands fa-instagram"></i> @muhashar_hrp</a>
+                        </li>
+                        <li class="flex border border-white rounded-full px-6 py-2 lg:py-2 lg:px-6 w-fit h-fit items-center justify-center text-white bg-transparent hover:bg-white hover:text-[#6DA2F4] transition">
+                            <a href="https://instagram.com/msaidfairuss" class="text-sm lg:text-xl"><i class="fa-brands fa-instagram"></i> @msaidfairuss</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <!-- Upper End -->
+
+            <!-- Down -->
+            <div class="text-white lg:text-2xl text-justify">
+                <p>We are currently living in an instant era, where technology allows all kinds of work and human affairs to be done quickly; there is even technology that allows us to travel through the air! But did you know that there was a time when humans did not have any technology? So, how did they manage to survive with such limited resources? Want to learn more about the evolution of technology across the ages, as well as its benefits and uses? Keep following us on “Techture,” where you can explore the rapidly evolving world of technology.</p>
+            </div>
+            <!-- Down End -->
+        </section>
+    </main>
+
+    <footer>
+        <div class="relative overflow-hidden rounded-t-4xl bg-white text-black p-10 md:p-20">
+            <div class="flex flex-col gap-6 mb-10 md:gap-10 md:mb-16 lg:mb-50 lg:flex-row lg:justify-between">
+                <h3 class="font-bold text-center md:text-left text-2xl md:text-3xl">Built for the future.<br>Designed for humans.</h3>
+                <div class="flex gap-10 md:gap-20 flex-col text-center md:flex-row md:justify-between">
+                    <div class="flex flex-col gap-2 justify-start">
+                        <h3 class="font-bold md:text-3xl mb-2">Explore</h3>
+                        <a href="#" class="text-md">Our Story</a>
+                        <a href="#" class="text-md">Gallery</a>
+                        <a href="#" class="text-md">Blog</a>
+                        <a href="#" class="text-md">Events</a>
+                    </div>
+                    <div class="flex flex-col gap-2 justify-start">
+                        <h3 class="font-bold md:text-3xl mb-2">Support</h3>
+                        <a href="#" class="text-md">Contact</a>
+                        <a href="#" class="text-md">Join Program</a>
+                        <a href="#" class="text-md">Rules</a>
+                        <a href="#" class="text-md">How It Works</a>
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <h3 class="font-bold md:text-3xl mb-2">Follow us on</h3>
+                        <a href="https://instagram.com" class="flex gap-1 justify-center items-center px-4 py-2 text-sm rounded-full border border-gray-400"><i class="fa-brands fa-instagram"></i>techture</a>
+                        <a href="https://facebook.com" class="flex gap-1 justify-center items-center px-4 py-2 text-sm rounded-full border border-gray-400"><i class="fa-brands fa-facebook"></i>Techture</a>
+                        <a href="https://youtube.com" class="flex gap-1 justify-center items-center px-4 py-2 text-sm rounded-full border border-gray-400"><i class="fa-brands fa-youtube"></i>TechtureYT</a>
+                    </div>
+                </div>
+            </div>
+            <span class="absolute text-[#7DAFFF] left-1/2 transform -translate-x-1/2 font-bold text-[5.5rem] -bottom-14 md:text-[10.5rem] md:-bottom-28 lg:-bottom-70 lg:text-[25rem] lg:tracking-[-2rem]">TECHTURE</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+</html>
